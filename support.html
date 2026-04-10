@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HeightMaxxing Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08111f;
+      --panel: rgba(14, 27, 45, 0.88);
+      --line: rgba(131, 222, 255, 0.25);
+      --text: #f4fbff;
+      --muted: #93a9be;
+      --accent: #73e8ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(115, 232, 255, 0.18), transparent 42%),
+        linear-gradient(180deg, #07101d 0%, #0c1627 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(18px);
+    }
+    h1, h2 { margin: 0 0 14px; }
+    h1 { font-size: clamp(2.2rem, 4vw, 3.4rem); }
+    h2 { font-size: 1.1rem; margin-top: 24px; }
+    p, li { color: var(--muted); line-height: 1.65; }
+    a { color: var(--accent); }
+    ul { padding-left: 18px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <h1>Support</h1>
+      <p>Email <a href="mailto:support@heightmaxxing.app">support@heightmaxxing.app</a> for help with purchases, subscriptions, bugs, or product questions.</p>
+
+      <h2>Typical issues we can help with</h2>
+      <ul>
+        <li>Subscription restore and billing questions</li>
+        <li>Onboarding or paywall issues</li>
+        <li>Measurement, report, or plan bugs</li>
+        <li>Accessibility or account-related support</li>
+      </ul>
+
+      <h2>Response window</h2>
+      <p>We aim to respond within 2 business days.</p>
+
+      <h2>Medical note</h2>
+      <p>HeightMaxxing is an educational and coaching product. It does not replace a clinician. If you are concerned about growth rate, puberty timing, pain, or possible deficiencies, speak with a qualified healthcare professional.</p>
+    </section>
+  </main>
+</body>
+</html>
